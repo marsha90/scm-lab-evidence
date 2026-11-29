@@ -1,1 +1,1 @@
-Development target: staging
+Development target: staging (production after approval)
